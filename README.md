@@ -9,7 +9,7 @@ My background spans senior HR business partnership, workforce strategy, organiza
 * 🔭 I’m currently working on AI-informed HR frameworks that connect workforce strategy, people data, systems, and decision support.
 * 👯 I’m interested in collaborating on people analytics, HR technology, workforce data, and organizational effectiveness projects.
 * 💬 Ask me about HRIS, People Analytics, Workday, workforce strategy, and HR operations.
-* 📫 Connect with me on [LinkedIn](www.linkedin.com/in/schimera).
+* 📫 Connect with me on [LinkedIn](http://www.linkedin.com/in/schimera).
 
 ## How I Bridge Strategy and Technical Delivery
 
