@@ -2,7 +2,7 @@
 
 ### Strategic HR Operations | People Systems | Workforce Analytics
 
-I am a Strategic HR Operations and People Systems leader with 15+ years of experience supporting Product, Engineering, R&D, technology, and global organizations.
+I am a Strategic HR Operations and People Systems leader with 10+ years of experience supporting Product, Engineering, R&D, technology, and global organizations.
 
 My background spans senior HR business partnership, workforce strategy, organizational design, HR technology, people analytics, and operational transformation. I translate complex workforce needs into data-informed decisions, scalable processes, stronger controls, and practical operating models.
 
