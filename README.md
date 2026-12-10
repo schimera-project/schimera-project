@@ -1,6 +1,6 @@
 # Hi, I'm Shihwa Meza 👋
 
-### Strategic HR Operations | People Systems | Workforce Analytics
+### Strategic HR Operations | Enterprise Transformation | People Systems & Workforce Analytics
 
 I am a Strategic HR Operations and People Systems leader with 10+ years of experience supporting Product, Engineering, R&D, technology, and global organizations.
 
